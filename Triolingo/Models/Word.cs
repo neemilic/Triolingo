@@ -4,9 +4,13 @@ using System.Linq;
 using System.Text;
 using System.Threading.Tasks;
 
-namespace Triolingo.Models
+namespace LanguageDiary.Models;
+
+public class Word
 {
-    internal class Word
-    {
-    }
+    public int Id { get; set; }
+    public int TopicId { get; set; }
+    public string Original { get; set; } = "";
+    public string Translation { get; set; } = "";
+    public bool IsLearned { get; set; }
 }
